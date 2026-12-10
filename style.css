@@ -1,0 +1,42 @@
+/* style.css : Le design de la boutique */
+/* On met en forme le corps de la page */
+body {
+    font-family: Arial, sans-serif; /* Police lisible */
+    margin: 0; /* Pas de marge */
+    background: #f5f5f5; /* Fond gris clair */
+}
+
+/* En-tête en vert, couleur marché */
+header {
+    background: #2e7d32; /* Vert foncé */
+    color: white; /* Texte blanc */
+    text-align: center; /* Centré */
+    padding: 20px; /* Espace intérieur */
+}
+
+/* Barre de recherche */
+#recherche {
+    padding: 10px;
+    width: 80%; /* Large */
+    border-radius: 8px; /* Coins arrondis */
+    border: none;
+}
+
+/* Chaque carte produit */
+.produit {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Petite ombre */
+}
+
+/* Boutons */
+button {
+    background: #25D366; /* Vert WhatsApp */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer; /* Curseur main */
+}
