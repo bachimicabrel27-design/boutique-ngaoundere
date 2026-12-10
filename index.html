@@ -1,0 +1,40 @@
+<!-- index.html : Page principale de la boutique -->
+<!-- Structure HTML : en-tête, produits, panier -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Ngaoundéré</title>
+    <!-- On lie le fichier CSS pour le design -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- En-tête de la boutique -->
+    <header>
+        <h1>🛍️ Boutique Ngaoundéré</h1>
+        <p>Livraison rapide à Ngaoundéré - Paiement à la livraison</p>
+        <!-- Barre de recherche : filtre les produits -->
+        <input type="text" id="recherche" placeholder="Rechercher un produit...">
+    </header>
+
+    <!-- Section des produits : remplie par JavaScript -->
+    <main>
+        <h2>Nos Produits</h2>
+        <!-- Les produits s'affichent ici via script.js -->
+        <div id="liste-produits"></div>
+
+        <!-- Panier -->
+        <h2>🛒 Mon Panier</h2>
+        <!-- Liste des produits dans le panier -->
+        <div id="panier"></div>
+        <!-- Total du panier -->
+        <p id="total">Total : 0 FCFA</p>
+        <!-- Bouton pour commander via WhatsApp -->
+        <button onclick="commanderWhatsApp()">Commander sur WhatsApp</button>
+    </main>
+
+    <!-- On lie le fichier JavaScript à la fin pour que HTML charge d'abord -->
+    <script src="script.js"></script>
+</body>
+</html>
